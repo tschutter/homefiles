@@ -23,7 +23,7 @@ fi
 alias pgrep="pgrep -f -l"
 
 # More secure defaults for pwgen(1).
-alias pwgen="pwgen --capitalize --numerals --symbols 14 --secure"
+alias pwgen="pwgen -1 --capitalize --numerals --secure --symbols 20"
 
 # Clear the screen and the scrollback buffer.
 if command -v tput >/dev/null 2>&1; then
