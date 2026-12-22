@@ -22,8 +22,8 @@ fi
 # pgrep(1).
 alias pgrep="pgrep -f -l"
 
-# More secure defaults for pwgen(1) and copy to clipboard.
-alias pwgen="pwgen -1 --capitalize --numerals --secure --symbols 20 | tee /dev/tty | xclip"
+# More secure defaults for pwgen(1), echo, and copy to clipboard.
+alias pwgen="pwgen -1 --capitalize --numerals --secure --symbols 20 | xclip -filter -selection clipboard"
 
 # Clear the screen and the scrollback buffer.
 if command -v tput >/dev/null 2>&1; then
